@@ -1,4 +1,4 @@
-# Привет! Я Андрей
+<img width="1560" height="1641" alt="image" src="https://github.com/user-attachments/assets/82546846-3c69-4efc-9475-63a4a89007f0" /># Привет! Я Андрей
 
 **AI Engineering · Machine Learning · Автоматизация бизнес-процессов**
 
@@ -41,4 +41,4 @@
 
 ## Контакты
 
-[Kwork](https://kwork.ru/user/andrmunboya)
+[Telegram](https://t.me/chupapipiiik)
