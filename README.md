@@ -1,6 +1,6 @@
 <img src="./assets/moscow.svg" width="100%" alt="Андрей · HR Tech · Data Analytics · AI Automation. Вечерняя Москва за окном рабочего кабинета.">
 
-<p><picture><source media="(max-width: 760px)" srcset="assets/career-small.svg"><img align="top" width="100%" src="assets/career.svg" alt="Hoff Tech · Стажёр-аналитик · SQL и витрины данных · ЛАНИТ · LDM · HR-стажёр · Анализ зарплат в IT · Свои проекты · ML и AI · Ранжирование и проверка задач"></picture><a href="https://github.com/Andrmunboya/parser-for-hr"><picture><source media="(max-width: 760px)" srcset="assets/salary-small.svg"><img align="top" width="100%" src="assets/salary.svg" alt="Parser for HR Сравниваю зарплаты в IT по специальностям и грейдам. 12 402 вакансии с уникальными ссылками в отчёте"></picture></a><picture><source media="(max-width: 760px)" srcset="assets/impact-small.svg"><img align="top" width="100%" src="assets/impact.svg" alt="12 402 · вакансии в отчёте · hh.ru и Хабр Карьера · 174 → 1 · группа «Аналитик 1С» · 174 названия в 290 вакансиях · ≈ 50% · экономии времени · На контент, по моей оценке"></picture><a href="https://github.com/Andrmunboya/avito-recsys-portfolio"><picture><source media="(max-width: 760px)" srcset="assets/rank-small.svg"><img align="top" width="100%" src="assets/rank.svg" alt="Avito ML Cup Меняю порядок объявлений под интересы пользователя. 0,32893 → 0,36070 NDCG  ·  14 423 ленты на валидации"></picture></a><a href="https://github.com/Andrmunboya/ai-workforce-os"><picture><source media="(max-width: 760px)" srcset="assets/flow-small.svg"><img align="top" width="100%" src="assets/flow.svg" alt="AI Workforce OS Моделирую работу команды от задания до согласования. Локальное демо Роли действуют по заданным правилам"></picture></a><a href="https://t.me/chupapipiiik"><picture><source media="(max-width: 760px)" srcset="assets/city-small.svg"><img align="top" width="100%" src="assets/city.svg" alt="Написать в Telegram"></picture></a></p>
+<p><picture><source media="(max-width: 760px)" srcset="assets/career-small.svg"><img align="top" width="100%" src="assets/career.svg" alt="Hoff Tech · Стажёр-аналитик · SQL и витрины данных · ЛАНИТ · LDM · HR-стажёр · Анализ зарплат в IT · Свои проекты · ML и AI · Ранжирование и проверка задач"></picture><a href="https://github.com/Andrmunboya/parser-for-hr"><picture><source media="(max-width: 760px)" srcset="assets/salary-small.svg"><img align="top" width="100%" src="assets/salary.svg" alt="Parser for HR Сравниваю зарплаты в IT по специальностям и грейдам. 12 402 вакансии с уникальными ссылками в отчёте"></picture></a><picture><source media="(max-width: 760px)" srcset="assets/impact-small.svg"><img align="top" width="100%" src="assets/impact.svg" alt="12 402 · вакансии в отчёте · hh.ru и Хабр Карьера · 174 → 1 · группа «Аналитик 1С» · 174 названия в 290 вакансиях · ≈ 50% · экономии времени · На контент, по моей оценке"></picture><a href="https://github.com/Andrmunboya/ai-workforce-os"><picture><source media="(max-width: 760px)" srcset="assets/flow-small.svg"><img align="top" width="100%" src="assets/flow.svg" alt="AI Workforce OS Моделирую работу команды от задания до согласования. Локальное демо Роли действуют по заданным правилам"></picture></a><a href="https://github.com/Andrmunboya/Andrmunboya/blob/main/demo/README.md"><picture><source media="(max-width: 760px)" srcset="assets/templates-small.svg"><img align="top" width="100%" src="assets/templates.svg" alt="Everyday Templates AI · от идеи до проверки видео"></picture></a><a href="https://github.com/Andrmunboya/avito-recsys-portfolio"><picture><source media="(max-width: 760px)" srcset="assets/rank-small.svg"><img align="top" width="100%" src="assets/rank.svg" alt="Avito ML Cup Меняю порядок объявлений под интересы пользователя. 0,32893 → 0,36070 NDCG  ·  14 423 ленты на валидации"></picture></a><picture><source media="(max-width: 760px)" srcset="assets/stack-small.svg"><img align="top" width="100%" src="assets/stack.svg" alt="Аналитика, машинное обучение и автоматизация"></picture><a href="https://t.me/chupapipiiik"><picture><source media="(max-width: 760px)" srcset="assets/city-small.svg"><img align="top" width="100%" src="assets/city.svg" alt="Написать в Telegram"></picture></a></p>
 
 <details>
 <summary><b>Обо мне, проекты, опыт и стек</b></summary>
@@ -10,6 +10,8 @@
 Сейчас изучаю машинное обучение и проектирую системы, в которых человек может проверить результат, вернуть его на доработку и утвердить конкретную версию.
 
 [Написать мне в Telegram ↗](https://t.me/chupapipiiik)
+
+[Пример отчёта Excel на вымышленных вакансиях](https://github.com/Andrmunboya/parser-for-hr/blob/main/examples/report-demo.xlsx) · [Методика анализа зарплат](https://github.com/Andrmunboya/parser-for-hr/blob/main/docs/design.md)
 
 ## Избранные проекты
 
@@ -30,6 +32,10 @@
 Спроектировал процесс, в котором исполнитель дорабатывает задачу после проверки, а владелец утверждает конкретную версию. Вместе с Codex собрал локальное демо. Роли в нём действуют по заданным правилам.
 
 **Автотесты проверяют восстановление состояния и согласование версий** · `Node.js`
+
+### [Everyday Templates AI ↗](https://github.com/Andrmunboya/Andrmunboya/blob/main/demo/README.md)
+
+Автоматизирую сборку коротких видео. В демо можно проверить, как система обрабатывает замечания к конкретной версии ролика.
 
 ## Опыт
 
