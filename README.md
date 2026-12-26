@@ -1,5 +1,10 @@
 <img src="./assets/moscow.svg" width="100%" alt="Андрей · ML, AI и автоматизация. Вечерняя Москва за окном рабочего кабинета.">
 
+<p><a href="https://github.com/Andrmunboya/parser-for-hr"><picture><source media="(max-width: 760px)" srcset="assets/salary-small.svg"><img align="top" width="100%" src="assets/salary.svg" alt="Parser for HR Сравниваю зарплаты в IT по специальностям и грейдам. 12 402 вакансии с уникальными ссылками в отчёте"></picture></a><a href="https://github.com/Andrmunboya/avito-recsys-portfolio"><picture><source media="(max-width: 760px)" srcset="assets/rank-small.svg"><img align="top" width="100%" src="assets/rank.svg" alt="Avito ML Cup Меняю порядок объявлений под интересы пользователя. 0,32893 → 0,36070 NDCG  ·  14 423 ленты на валидации"></picture></a><a href="https://github.com/Andrmunboya/ai-workforce-os"><picture><source media="(max-width: 760px)" srcset="assets/flow-small.svg"><img align="top" width="100%" src="assets/flow.svg" alt="AI Workforce OS Моделирую работу команды от задания до согласования. Локальное демо Роли действуют по заданным правилам"></picture></a><a href="https://t.me/chupapipiiik"><picture><source media="(max-width: 760px)" srcset="assets/city-small.svg"><img align="top" width="100%" src="assets/city.svg" alt="Написать в Telegram"></picture></a></p>
+
+<details>
+<summary><b>Обо мне, проекты, опыт и стек</b></summary>
+
 Привет, я Андрей. Мне нравится разбираться, как устроены сложные системы и где в них люди тратят время на рутину. В ЛАНИТ я начал с задачи из HR — как сравнить зарплаты, если одну и ту же профессию на разных площадках называют по-разному? Так появился мой парсер вакансий.
 
 Сейчас изучаю машинное обучение и проектирую системы, в которых человек может проверить результат, вернуть его на доработку и утвердить конкретную версию.
@@ -43,3 +48,6 @@
 
 - Московский технологический институт — информационные системы и технологии.
 - Московский авиационный институт — прикладная математика и информатика (предыдущее обучение).
+
+
+</details>
